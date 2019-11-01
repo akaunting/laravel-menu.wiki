@@ -8,7 +8,7 @@ $menu->removeBy('title', 'My Profile');
 $menu->removeBy('url', 'profile');
 ```
 
-You may also use `removeByTitle` helper method to remove the menu item by its title.
+You may also use `removeByTitle` helper method to remove the menu items by their title.
 
 ```php
 $menu = menu()->instance('sidebar');
