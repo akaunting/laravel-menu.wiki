@@ -54,7 +54,7 @@ menu()->create('navbar', function($menu) {
     ]);
 
     $menu->add([
-        'route' => ['profile', ['user' => 'nwidart']],
+        'route' => ['profile', ['user' => 'joe']],
         'title' => 'Visit My Profile',
         'attributes' => [
             'target' => '_blank'
